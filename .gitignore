@@ -1,0 +1,69 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Kiro generated files
+.kiro/logs/
+.kiro/cache/
+.kiro/temp/
+.kiro/output/
+.kiro/results/
+.kiro/process/
+*.kiro.log
+*.kiro.tmp
+
+# Keep important Kiro config files
+!.kiro/steering/
+!.kiro/specs/
+!.kiro/settings/
+
+# Environment variables (keep template)
+.env
+!.env.example
+
+# Keep documentation
+!README.md
+!requirements.txt
+!*.md
+
+# Project specific
+output/
+*.csv
+*.html
+*.pdf
+*.docx
